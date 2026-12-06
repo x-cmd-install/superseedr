@@ -47,12 +47,12 @@ Total: **225,683** lines of code across **394** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 1 | 2 | 1 | 1 | 1 |
-| last60d | 2026-10-06 | 2 | 17 | 3 | 5 | 3 | 66 |
-| 90d | 2026-09-06 | 3 | 22 | 5 | 7 | 4 | 89 |
-| last180d | 2026-06-08 | 8 | 52 | 12 | 23 | 13 | 466 |
-| 360d | 2025-12-10 | 30 | 98 | 12 | 78 | 18 | 1449 |
-| last720d | 2024-12-15 | 61 | 164 | 12 | 103 | 19 | 2123 |
+| 30d | 2026-11-06 | 1 | 0 | 2 | 1 | 1 | 1 |
+| last60d | 2026-10-07 | 2 | 17 | 3 | 5 | 3 | 66 |
+| 90d | 2026-09-07 | 3 | 21 | 5 | 6 | 3 | 89 |
+| last180d | 2026-06-09 | 8 | 52 | 12 | 23 | 13 | 466 |
+| 360d | 2025-12-11 | 30 | 97 | 12 | 77 | 18 | 1449 |
+| last720d | 2024-12-16 | 61 | 164 | 12 | 103 | 19 | 2123 |
 
 ## Release assets
 
@@ -73,15 +73,6 @@ Total: **225,683** lines of code across **394** files in the top 5 languages.
 | [superseedr_v1.0.17_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr_v1.0.17_linux-arm64.tar.gz) | 9.7 MiB | `native/linux/arm64` |
 | [superseedr_v1.0.17_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr_v1.0.17_x64_en-US.msi) | 11.3 MiB | `other` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/superseedr). **3** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.0.17` | ✅ latest |
-| Void | `1.0.16` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for superseedr lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `superseedr` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +82,4 @@ Install metadata for superseedr lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:01:14Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:37:53Z._
