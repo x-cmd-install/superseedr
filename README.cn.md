@@ -14,11 +14,11 @@ x install superseedr
 
 ## 代码洞察
 
-合计: **225,683** 行代码（覆盖前 5 种语言、共 **394** 个文件）。
+合计: **232,087** 行代码（覆盖前 5 种语言、共 **400** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 206,146 | 2,605 | 18,824 | 287 |
+| Rust | 212,547 | 2,715 | 19,192 | 293 |
 | Python | 8,481 | 57 | 1,291 | 53 |
 | JavaScript | 3,316 | 98 | 76 | 29 |
 | TypeScript | 2,464 | 18 | 233 | 4 |
@@ -31,47 +31,47 @@ x install superseedr
 
 ## 发布
 
-- **最新版本**: `v1.0.17` (2026-11-06)
-- **最近提交**: 2026-11-06
+- **最新版本**: `v1.0.18` (2026-12-07)
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 688 · **Fork**: 28 · **开放 issue**: 122 · **贡献者**: 6
+- **Star**: 690 · **Fork**: 28 · **开放 issue**: 124 · **贡献者**: 6
 
 ## 累计统计
 
-- **发布数**: 61 · **已合并 PR**: 164 · **开放 PR**: 12 · **已关闭 issue**: 103 · **开放 issue**: 19 · **提交数**: 2123
+- **发布数**: 62 · **已合并 PR**: 165 · **开放 PR**: 11 · **已关闭 issue**: 104 · **开放 issue**: 20 · **提交数**: 2153
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 0 | 2 | 1 | 1 | 1 |
-| last60d | 2026-10-07 | 2 | 17 | 3 | 5 | 3 | 66 |
-| 90d | 2026-09-07 | 3 | 21 | 5 | 6 | 3 | 89 |
-| last180d | 2026-06-09 | 8 | 52 | 12 | 23 | 13 | 466 |
-| 360d | 2025-12-11 | 30 | 97 | 12 | 77 | 18 | 1449 |
-| last720d | 2024-12-16 | 61 | 164 | 12 | 103 | 19 | 2123 |
+| 30d | 2026-11-08 | 1 | 1 | 1 | 1 | 2 | 14 |
+| last60d | 2026-10-09 | 3 | 17 | 2 | 5 | 4 | 91 |
+| 90d | 2026-09-09 | 4 | 21 | 4 | 7 | 4 | 107 |
+| last180d | 2026-06-11 | 9 | 53 | 11 | 24 | 14 | 486 |
+| 360d | 2025-12-13 | 30 | 98 | 11 | 78 | 19 | 1463 |
+| last720d | 2024-12-18 | 62 | 165 | 11 | 104 | 20 | 2153 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [superseedr-private-v1.0.17-x64-setup.exe](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-private-v1.0.17-x64-setup.exe) | 7.4 MiB | `other` |
-| [superseedr-private_v1.0.17_amd64.deb](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-private_v1.0.17_amd64.deb) | 8.9 MiB | `runtime/deb/amd64` |
-| [superseedr-private_v1.0.17_arm64.deb](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-private_v1.0.17_arm64.deb) | 7.9 MiB | `runtime/deb/arm64` |
-| [superseedr-private_v1.0.17_linux-amd64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-private_v1.0.17_linux-amd64.tar.gz) | 7.4 MiB | `native/linux/x64` |
-| [superseedr-private_v1.0.17_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-private_v1.0.17_linux-arm64.tar.gz) | 6.8 MiB | `native/linux/arm64` |
-| [superseedr-private_v1.0.17_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-private_v1.0.17_x64_en-US.msi) | 8.1 MiB | `other` |
-| [superseedr-v1.0.17-private-universal-macos.pkg](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-v1.0.17-private-universal-macos.pkg) | 14.5 MiB | `native/darwin/x64` |
-| [superseedr-v1.0.17-universal-macos.pkg](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-v1.0.17-universal-macos.pkg) | 20.1 MiB | `native/darwin/x64` |
-| [superseedr-v1.0.17-x64-setup.exe](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr-v1.0.17-x64-setup.exe) | 9.4 MiB | `other` |
-| [superseedr_v1.0.17_amd64.deb](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr_v1.0.17_amd64.deb) | 12.2 MiB | `runtime/deb/amd64` |
-| [superseedr_v1.0.17_arm64.deb](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr_v1.0.17_arm64.deb) | 11.0 MiB | `runtime/deb/arm64` |
-| [superseedr_v1.0.17_linux-amd64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr_v1.0.17_linux-amd64.tar.gz) | 10.4 MiB | `native/linux/x64` |
-| [superseedr_v1.0.17_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr_v1.0.17_linux-arm64.tar.gz) | 9.7 MiB | `native/linux/arm64` |
-| [superseedr_v1.0.17_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.17/superseedr_v1.0.17_x64_en-US.msi) | 11.3 MiB | `other` |
+| [superseedr-private-v1.0.18-x64-setup.exe](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-private-v1.0.18-x64-setup.exe) | 7.4 MiB | `other` |
+| [superseedr-private_v1.0.18_amd64.deb](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-private_v1.0.18_amd64.deb) | 9.5 MiB | `runtime/deb/amd64` |
+| [superseedr-private_v1.0.18_arm64.deb](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-private_v1.0.18_arm64.deb) | 8.5 MiB | `runtime/deb/arm64` |
+| [superseedr-private_v1.0.18_linux-amd64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-private_v1.0.18_linux-amd64.tar.gz) | 8.0 MiB | `native/linux/x64` |
+| [superseedr-private_v1.0.18_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-private_v1.0.18_linux-arm64.tar.gz) | 7.3 MiB | `native/linux/arm64` |
+| [superseedr-private_v1.0.18_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-private_v1.0.18_x64_en-US.msi) | 8.2 MiB | `other` |
+| [superseedr-v1.0.18-private-universal-macos.pkg](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-v1.0.18-private-universal-macos.pkg) | 15.5 MiB | `native/darwin/x64` |
+| [superseedr-v1.0.18-universal-macos.pkg](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-v1.0.18-universal-macos.pkg) | 21.1 MiB | `native/darwin/x64` |
+| [superseedr-v1.0.18-x64-setup.exe](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr-v1.0.18-x64-setup.exe) | 9.5 MiB | `other` |
+| [superseedr_v1.0.18_amd64.deb](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_amd64.deb) | 12.8 MiB | `runtime/deb/amd64` |
+| [superseedr_v1.0.18_arm64.deb](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_arm64.deb) | 11.5 MiB | `runtime/deb/arm64` |
+| [superseedr_v1.0.18_linux-amd64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_linux-amd64.tar.gz) | 11.0 MiB | `native/linux/x64` |
+| [superseedr_v1.0.18_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_linux-arm64.tar.gz) | 10.2 MiB | `native/linux/arm64` |
+| [superseedr_v1.0.18_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_x64_en-US.msi) | 11.4 MiB | `other` |
 
 ## 改进这些数据
 
@@ -82,4 +82,4 @@ superseedr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:37:53Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:42:00Z._
