@@ -37,22 +37,22 @@ Total: **232,087** lines of code across **400** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 690 · **Forks**: 28 · **Open issues**: 124 · **Contributors**: 6
+- **Stars**: 690 · **Forks**: 28 · **Open issues**: 125 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 165 · **Open PRs**: 11 · **Closed issues**: 104 · **Open issues**: 20 · **Commits**: 2153
+- **Releases**: 62 · **Merged PRs**: 165 · **Open PRs**: 11 · **Closed issues**: 104 · **Open issues**: 21 · **Commits**: 2153
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 1 | 1 | 1 | 2 | 14 |
-| last60d | 2026-10-09 | 3 | 17 | 2 | 5 | 4 | 91 |
-| 90d | 2026-09-09 | 4 | 21 | 4 | 7 | 4 | 107 |
-| last180d | 2026-06-11 | 9 | 53 | 11 | 24 | 14 | 486 |
-| 360d | 2025-12-13 | 30 | 98 | 11 | 78 | 19 | 1463 |
-| last720d | 2024-12-18 | 62 | 165 | 11 | 104 | 20 | 2153 |
+| 30d | 2026-11-09 | 1 | 1 | 1 | 1 | 3 | 14 |
+| last60d | 2026-10-10 | 3 | 17 | 2 | 5 | 5 | 91 |
+| 90d | 2026-09-10 | 4 | 21 | 4 | 7 | 5 | 107 |
+| last180d | 2026-06-12 | 9 | 53 | 11 | 23 | 15 | 486 |
+| 360d | 2025-12-14 | 30 | 98 | 11 | 78 | 20 | 1463 |
+| last720d | 2024-12-19 | 62 | 165 | 11 | 104 | 21 | 2153 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for superseedr lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:41:59Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:33:38Z._
