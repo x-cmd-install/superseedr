@@ -4,7 +4,7 @@
   visiblename: superseedr
   version: 1.0.17
   origversion: 1.0.17-1
-  status: newest
+  status: outdated
   summary: A BitTorrent Client in your Terminal
   maintainers:
     - txtsd@aur
@@ -14,8 +14,8 @@
   srcname: superseedr-bin
   binname: superseedr-bin
   visiblename: superseedr-bin
-  version: 1.0.17
-  origversion: 1.0.17-1
+  version: 1.0.18
+  origversion: 1.0.18-1
   status: newest
   summary: A BitTorrent Client in your Terminal
   maintainers:
@@ -25,7 +25,7 @@
 - repo: homebrew
   srcname: superseedr
   visiblename: superseedr
-  version: 1.0.17
+  version: 1.0.18
   origversion: null
   status: newest
   summary: BitTorrent Client in your Terminal
