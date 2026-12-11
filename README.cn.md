@@ -37,7 +37,7 @@ x install superseedr
 
 ## 流行度
 
-- **Star**: 691 · **Fork**: 28 · **开放 issue**: 125 · **贡献者**: 6
+- **Star**: 693 · **Fork**: 28 · **开放 issue**: 125 · **贡献者**: 6
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install superseedr
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 1 | 1 | 1 | 3 | 14 |
-| last60d | 2026-10-11 | 3 | 17 | 2 | 5 | 5 | 91 |
-| 90d | 2026-09-11 | 4 | 21 | 4 | 7 | 5 | 107 |
-| last180d | 2026-06-13 | 9 | 53 | 11 | 23 | 15 | 486 |
-| 360d | 2025-12-15 | 30 | 98 | 11 | 78 | 19 | 1463 |
-| last720d | 2024-12-20 | 62 | 165 | 11 | 104 | 21 | 2153 |
+| 30d | 2026-11-11 | 1 | 1 | 1 | 1 | 3 | 14 |
+| last60d | 2026-10-12 | 3 | 17 | 2 | 5 | 5 | 91 |
+| 90d | 2026-09-12 | 4 | 21 | 4 | 7 | 5 | 107 |
+| last180d | 2026-06-14 | 9 | 53 | 11 | 22 | 15 | 486 |
+| 360d | 2025-12-16 | 30 | 97 | 11 | 78 | 19 | 1463 |
+| last720d | 2024-12-21 | 62 | 165 | 11 | 104 | 21 | 2153 |
 
 ## Release 资产
 
@@ -73,15 +73,6 @@ x install superseedr
 | [superseedr_v1.0.18_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_linux-arm64.tar.gz) | 10.2 MiB | `native/linux/arm64` |
 | [superseedr_v1.0.18_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_x64_en-US.msi) | 11.4 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/superseedr) 上共有 **5** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.0.18` | ✅ latest |
-| Void | `1.0.16` | ⚠️ outdated |
-
 ## 改进这些数据
 
 superseedr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `superseedr` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +82,4 @@ superseedr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:43:01Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:42:44Z._
