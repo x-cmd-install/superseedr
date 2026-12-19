@@ -2,9 +2,9 @@
   srcname: superseedr
   binname: superseedr
   visiblename: superseedr
-  version: 1.0.17
-  origversion: 1.0.17-1
-  status: outdated
+  version: 1.0.18
+  origversion: 1.0.18-1
+  status: newest
   summary: A BitTorrent Client in your Terminal
   maintainers:
     - txtsd@aur
