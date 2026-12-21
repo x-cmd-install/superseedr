@@ -47,12 +47,12 @@ Total: **232,087** lines of code across **400** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 1 | 1 | 1 | 3 | 4 |
-| last60d | 2026-10-21 | 2 | 11 | 2 | 3 | 5 | 65 |
-| 90d | 2026-09-21 | 4 | 20 | 4 | 7 | 6 | 95 |
-| last180d | 2026-06-23 | 8 | 52 | 11 | 20 | 16 | 448 |
-| 360d | 2025-12-25 | 29 | 96 | 11 | 75 | 19 | 1358 |
-| last720d | 2024-12-30 | 62 | 165 | 11 | 104 | 22 | 2153 |
+| 30d | 2026-11-21 | 1 | 1 | 1 | 1 | 3 | 4 |
+| last60d | 2026-10-22 | 2 | 11 | 2 | 3 | 5 | 65 |
+| 90d | 2026-09-22 | 4 | 19 | 4 | 7 | 6 | 95 |
+| last180d | 2026-06-24 | 8 | 52 | 11 | 19 | 16 | 448 |
+| 360d | 2025-12-26 | 29 | 96 | 11 | 75 | 19 | 1358 |
+| last720d | 2024-12-31 | 62 | 165 | 11 | 104 | 22 | 2153 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for superseedr lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:59:53Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:39:40Z._
