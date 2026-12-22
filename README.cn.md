@@ -41,18 +41,18 @@ x install superseedr
 
 ## 累计统计
 
-- **发布数**: 62 · **已合并 PR**: 165 · **开放 PR**: 11 · **已关闭 issue**: 104 · **开放 issue**: 22 · **提交数**: 2153
+- **发布数**: 62 · **已合并 PR**: 165 · **开放 PR**: 12 · **已关闭 issue**: 104 · **开放 issue**: 22 · **提交数**: 2153
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 1 | 1 | 1 | 3 | 4 |
-| last60d | 2026-10-22 | 2 | 11 | 2 | 3 | 5 | 65 |
-| 90d | 2026-09-22 | 4 | 19 | 4 | 7 | 6 | 95 |
-| last180d | 2026-06-24 | 8 | 52 | 11 | 19 | 16 | 448 |
-| 360d | 2025-12-26 | 29 | 96 | 11 | 75 | 19 | 1358 |
-| last720d | 2024-12-31 | 62 | 165 | 11 | 104 | 22 | 2153 |
+| 30d | 2026-11-22 | 1 | 1 | 2 | 1 | 3 | 4 |
+| last60d | 2026-10-23 | 2 | 11 | 3 | 3 | 5 | 65 |
+| 90d | 2026-09-23 | 3 | 18 | 5 | 7 | 6 | 95 |
+| last180d | 2026-06-25 | 8 | 52 | 12 | 19 | 16 | 448 |
+| 360d | 2025-12-27 | 29 | 96 | 12 | 75 | 19 | 1358 |
+| last720d | 2025-01-01 | 62 | 165 | 12 | 104 | 22 | 2153 |
 
 ## Release 资产
 
@@ -73,6 +73,15 @@ x install superseedr
 | [superseedr_v1.0.18_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_linux-arm64.tar.gz) | 10.2 MiB | `native/linux/arm64` |
 | [superseedr_v1.0.18_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_x64_en-US.msi) | 11.4 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/superseedr) 上共有 **5** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.0.18` | ✅ latest |
+| Void | `1.0.16` | ⚠️ outdated |
+
 ## 改进这些数据
 
 superseedr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `superseedr` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -82,4 +91,4 @@ superseedr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:39:41Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:44:41Z._
