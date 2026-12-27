@@ -36,6 +36,30 @@
   origversion: null
   status: rolling
   summary: BitTorrent Client in your Terminal
+- repo: vaur
+  srcname: superseedr
+  binname: superseedr
+  visiblename: superseedr
+  version: 1.0.18
+  origversion: 1.0.18-1
+  status: newest
+  summary: A BitTorrent Client in your Terminal
+  maintainers:
+    - txtsd@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: superseedr-bin
+  binname: superseedr-bin
+  visiblename: superseedr-bin
+  version: 1.0.18
+  origversion: 1.0.18-1
+  status: newest
+  summary: A BitTorrent Client in your Terminal
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - GPL-3.0-or-later
 - repo: void_x86_64
   subrepo: x86_64
   srcname: superseedr
