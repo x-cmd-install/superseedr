@@ -37,22 +37,22 @@ Total: **232,087** lines of code across **400** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 701 · **Forks**: 28 · **Open issues**: 126 · **Contributors**: 6
+- **Stars**: 704 · **Forks**: 29 · **Open issues**: 127 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 166 · **Open PRs**: 12 · **Closed issues**: 104 · **Open issues**: 22 · **Commits**: 2153
+- **Releases**: 62 · **Merged PRs**: 166 · **Open PRs**: 12 · **Closed issues**: 104 · **Open issues**: 23 · **Commits**: 2153
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 1 | 1 | 1 | 3 | 0 |
-| last60d | 2026-10-29 | 2 | 10 | 3 | 2 | 5 | 41 |
-| 90d | 2026-09-29 | 3 | 19 | 5 | 6 | 6 | 94 |
-| last180d | 2026-07-01 | 7 | 51 | 12 | 18 | 15 | 444 |
-| 360d | 2026-01-02 | 29 | 96 | 12 | 71 | 19 | 1324 |
-| last720d | 2025-01-07 | 62 | 166 | 12 | 104 | 22 | 2153 |
+| 30d | 2026-11-29 | 1 | 1 | 1 | 1 | 4 | 0 |
+| last60d | 2026-10-30 | 2 | 9 | 3 | 2 | 6 | 41 |
+| 90d | 2026-09-30 | 3 | 19 | 5 | 6 | 7 | 94 |
+| last180d | 2026-07-02 | 7 | 51 | 12 | 18 | 16 | 444 |
+| 360d | 2026-01-03 | 28 | 96 | 12 | 68 | 20 | 1324 |
+| last720d | 2025-01-08 | 62 | 166 | 12 | 104 | 23 | 2153 |
 
 ## Release assets
 
@@ -73,15 +73,6 @@ Total: **232,087** lines of code across **400** files in the top 5 languages.
 | [superseedr_v1.0.18_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_linux-arm64.tar.gz) | 10.2 MiB | `native/linux/arm64` |
 | [superseedr_v1.0.18_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_x64_en-US.msi) | 11.4 MiB | `other` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/superseedr). **5** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.0.18` | ✅ latest |
-| Void | `1.0.16` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for superseedr lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `superseedr` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +82,4 @@ Install metadata for superseedr lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:30:17Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:31Z._

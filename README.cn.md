@@ -37,22 +37,22 @@ x install superseedr
 
 ## 流行度
 
-- **Star**: 701 · **Fork**: 28 · **开放 issue**: 126 · **贡献者**: 6
+- **Star**: 704 · **Fork**: 29 · **开放 issue**: 127 · **贡献者**: 6
 
 ## 累计统计
 
-- **发布数**: 62 · **已合并 PR**: 166 · **开放 PR**: 12 · **已关闭 issue**: 104 · **开放 issue**: 22 · **提交数**: 2153
+- **发布数**: 62 · **已合并 PR**: 166 · **开放 PR**: 12 · **已关闭 issue**: 104 · **开放 issue**: 23 · **提交数**: 2153
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 1 | 1 | 1 | 3 | 0 |
-| last60d | 2026-10-29 | 2 | 10 | 3 | 2 | 5 | 41 |
-| 90d | 2026-09-29 | 3 | 19 | 5 | 6 | 6 | 94 |
-| last180d | 2026-07-01 | 7 | 51 | 12 | 18 | 15 | 444 |
-| 360d | 2026-01-02 | 29 | 96 | 12 | 71 | 19 | 1324 |
-| last720d | 2025-01-07 | 62 | 166 | 12 | 104 | 22 | 2153 |
+| 30d | 2026-11-29 | 1 | 1 | 1 | 1 | 4 | 0 |
+| last60d | 2026-10-30 | 2 | 9 | 3 | 2 | 6 | 41 |
+| 90d | 2026-09-30 | 3 | 19 | 5 | 6 | 7 | 94 |
+| last180d | 2026-07-02 | 7 | 51 | 12 | 18 | 16 | 444 |
+| 360d | 2026-01-03 | 28 | 96 | 12 | 68 | 20 | 1324 |
+| last720d | 2025-01-08 | 62 | 166 | 12 | 104 | 23 | 2153 |
 
 ## Release 资产
 
@@ -73,15 +73,6 @@ x install superseedr
 | [superseedr_v1.0.18_linux-arm64.tar.gz](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_linux-arm64.tar.gz) | 10.2 MiB | `native/linux/arm64` |
 | [superseedr_v1.0.18_x64_en-US.msi](https://github.com/Jagalite/superseedr/releases/download/v1.0.18/superseedr_v1.0.18_x64_en-US.msi) | 11.4 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/superseedr) 上共有 **7** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.0.18` | ✅ latest |
-| Void | `1.0.16` | ⚠️ outdated |
-
 ## 改进这些数据
 
 superseedr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `superseedr` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +82,4 @@ superseedr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:30:18Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:07:32Z._
